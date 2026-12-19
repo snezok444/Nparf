@@ -15,18 +15,18 @@ from telegram.ext import Application, CommandHandler, ContextTypes, MessageHandl
 # ===================== НАСТРОЙКИ — ЗАПОЛНИТЕ =====================
 # Токен от @BotFather. If Bothost/Waifly уже дал переменную окружения
 # TELEGRAM_BOT_TOKEN — значение отсюда возьмётся автоматически.
-BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "ВСТАВЬТЕ_ТОКЕН_ОТ_BOTFATHER")
+BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "9162758853:AAGAC_cljROAu9qLGuMYpDYY5gJZNNW-sOQ")
 
 # Telegram ID владельцев — заказы придут КАЖДОМУ из списка.
 # Узнать ID: написать боту @userinfobot, он пришлёт число.
-OWNER_IDS = [123456789, 987654321]
+OWNER_IDS = [1778770949, 1782830903]
 
 # Адрес файла каталога на сайте. Проверьте в браузере: должен открыться
 # текст, начинающийся со слова "const PERFUMES".
-DATA_URL = "https://ВАШ-САЙТ.vercel.app/data.js"
+DATA_URL = "https://nparf.vercel.app/data.js"
 
 # Адрес главной сайта — подставляется в приветствие бота.
-SITE_URL = "https://ВАШ-САЙТ.vercel.app"
+SITE_URL = "https://nparf.vercel.app"
 # ================================================================
 
 # Лестница скидок на наборы — должна совпадать с SET_DISCOUNTS в site.js!
