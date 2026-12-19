@@ -17,7 +17,7 @@ from telegram.ext import Application, CommandHandler, ContextTypes, MessageHandl
 # Токен НЕ храните в коде: Bothost передаёт его переменной окружения
 # TELEGRAM_BOT_TOKEN из поля Bot Token в панели. Если переменной нет,
 # впишите токен в кавычки ниже (но не публикуйте этот файл с токеном!).
-BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "ВСТАВЬТЕ_ТОКЕН_ОТ_BOTFATHER")
+BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "9162758853:AAGAC_cljROAu9qLGuMYpDYY5gJZNNW-sOQ")
 
 # Telegram ID владельцев — заказы придут КАЖДОМУ из списка.
 OWNER_IDS = [1778770949, 1782830903]
